@@ -36,7 +36,7 @@ pip install opencv-python librosa numpy Pillow tqdm
 
 ### 3. Настройка FFmpeg
 Проект использует специальную сборку `ffmpeg.exe` (102 МБ) с поддержкой всех необходимых аппаратных кодеков (включая Intel Arc QSV).
-1. Перейдите в раздел **[Releases](https://github.com)** этого репозитория.
+1. Перейдите в раздел **[Releases]([https://github.com](https://github.com/sdgrgreerr/ARL/releases))** этого репозитория.
 2. Скачайте прикрепленный файл `ffmpeg.exe` и поместите его в корневую папку рядом с `AudioRayLevel.py` (либо убедитесь, что `ffmpeg` прописан в системном `PATH`).
 
 ---
